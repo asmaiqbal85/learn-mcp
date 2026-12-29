@@ -1,0 +1,21 @@
+{
+	"jsonrpc": "2.0",
+	"id": 2,
+	"method": "tools/call",
+	"params": {
+		"name": "create_note",
+		"arguments": {
+			"customer": "Karachi Traders",
+			"text": "Asked for a price list",
+			"tag": "call"
+		},
+		"_meta": {
+			"io.modelcontextprotocol/protocolVersion": "2026-07-28",
+			"io.modelcontextprotocol/clientInfo": {
+				"name": "curl",
+				"version": "1.0.0"
+			},
+			"io.modelcontextprotocol/clientCapabilities": {}
+		}
+	}
+}
